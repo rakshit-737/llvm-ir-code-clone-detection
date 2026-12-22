@@ -1,0 +1,8 @@
+model,evaluation,n_eval,tp,tn,fp,fn,accuracy,acc_ci95_low,acc_ci95_high,precision,recall,f1_score,specificity,roc_auc,fpr,fnr
+Logistic Regression,Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Decision Tree,Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Random Forest,Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+SVM (RBF),Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+SVM (Linear),Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+KNN (k=3),Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Gradient Boosting,Diagnostic All-28 LOOCV (4 pos / 24 neg),28,4,24,0,0,1.0,0.8794,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
