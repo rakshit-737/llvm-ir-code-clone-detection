@@ -1,0 +1,8 @@
+model,evaluation,n_eval,tp,tn,fp,fn,accuracy,acc_ci95_low,acc_ci95_high,precision,recall,f1_score,specificity,roc_auc,fpr,fnr
+Logistic Regression,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Decision Tree,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Random Forest,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+SVM (RBF),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+SVM (Linear),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+KNN (k=3),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+Gradient Boosting,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
