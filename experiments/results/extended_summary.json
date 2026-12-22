@@ -1,0 +1,20 @@
+{
+  "note": "Supplementary controlled synthetic benchmark \u2014 strictly separate from DA1 primary 8-pair dataset.",
+  "num_programs": 24,
+  "num_families": 8,
+  "families": [
+    "abs_diff",
+    "addition",
+    "maximum",
+    "minimum",
+    "multiplication",
+    "safe_div",
+    "safe_mod",
+    "subtraction"
+  ],
+  "num_pairs": 276,
+  "num_positive_pairs": 24,
+  "num_negative_pairs": 252,
+  "semantic_equivalence_verified": true,
+  "comparison_csv": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/results/extended_model_comparison.csv"
+}
