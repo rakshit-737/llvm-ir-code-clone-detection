@@ -1,0 +1,15 @@
+opt_level,protocol,model,n_eval,tp,tn,fp,fn,accuracy,acc_ci95_low,acc_ci95_high,precision,recall,f1_score,specificity,roc_auc,fpr,fnr
+O0,Strict Unseen-Family 8-Fold,Logistic Regression,528,15,494,10,9,0.964,0.9445,0.9768,0.6,0.625,0.6122,0.9802,0.9812,0.0198,0.375
+O0,Strict Unseen-Family 8-Fold,Decision Tree,528,24,484,20,0,0.9621,0.9422,0.9753,0.5455,1.0,0.7059,0.9603,0.9752,0.0397,0.0
+O0,Strict Unseen-Family 8-Fold,Random Forest,528,22,486,18,2,0.9621,0.9422,0.9753,0.55,0.9167,0.6875,0.9643,0.9745,0.0357,0.0833
+O0,Strict Unseen-Family 8-Fold,SVM (RBF),528,12,494,10,12,0.9583,0.9377,0.9723,0.5455,0.5,0.5217,0.9802,0.9816,0.0198,0.5
+O0,Strict Unseen-Family 8-Fold,SVM (Linear),528,24,486,18,0,0.9659,0.9468,0.9783,0.5714,1.0,0.7273,0.9643,0.9734,0.0357,0.0
+O0,Strict Unseen-Family 8-Fold,KNN (k=3),528,22,486,18,2,0.9621,0.9422,0.9753,0.55,0.9167,0.6875,0.9643,0.9397,0.0357,0.0833
+O0,Strict Unseen-Family 8-Fold,Gradient Boosting,528,21,486,18,3,0.9602,0.94,0.9738,0.5385,0.875,0.6667,0.9643,0.9759,0.0357,0.125
+O2,Strict Unseen-Family 8-Fold,Logistic Regression,528,24,468,36,0,0.9318,0.9071,0.9503,0.4,1.0,0.5714,0.9286,0.9687,0.0714,0.0
+O2,Strict Unseen-Family 8-Fold,Decision Tree,528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.942,0.1071,0.0
+O2,Strict Unseen-Family 8-Fold,Random Forest,528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.9688,0.1071,0.0
+O2,Strict Unseen-Family 8-Fold,SVM (RBF),528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.9687,0.1071,0.0
+O2,Strict Unseen-Family 8-Fold,SVM (Linear),528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.9386,0.1071,0.0
+O2,Strict Unseen-Family 8-Fold,KNN (k=3),528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.9475,0.1071,0.0
+O2,Strict Unseen-Family 8-Fold,Gradient Boosting,528,24,450,54,0,0.8977,0.8689,0.9208,0.3077,1.0,0.4706,0.8929,0.942,0.1071,0.0
