@@ -1,0 +1,283 @@
+{
+  "timestamp_utc": "2026-12-22T12:39:49.415542+00:00",
+  "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "python_version": "3.12.14",
+  "clang_path": "/usr/bin/clang",
+  "clang_version": "clang version 22.1.8 (Fedora 22.1.8-4.fc44)",
+  "c_standard": "c11",
+  "opt_level": "-O2",
+  "extra_flags": [
+    "-fno-discard-value-names"
+  ],
+  "c_dir": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs",
+  "ir_dir": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2",
+  "total_files": 24,
+  "succeeded": 24,
+  "failed": 0,
+  "files": [
+    {
+      "c_file": "E01_add_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E01_add_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E01_add_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E01_add_v1.ll",
+      "success": true,
+      "size_bytes": 2104,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E02_add_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E02_add_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E02_add_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E02_add_v2.ll",
+      "success": true,
+      "size_bytes": 2104,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E03_add_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E03_add_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E03_add_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E03_add_v3.ll",
+      "success": true,
+      "size_bytes": 2112,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E04_mul_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E04_mul_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E04_mul_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E04_mul_v1.ll",
+      "success": true,
+      "size_bytes": 2104,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E05_mul_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E05_mul_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E05_mul_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E05_mul_v2.ll",
+      "success": true,
+      "size_bytes": 2108,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E06_mul_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E06_mul_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E06_mul_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E06_mul_v3.ll",
+      "success": true,
+      "size_bytes": 2122,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E07_sub_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E07_sub_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E07_sub_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E07_sub_v1.ll",
+      "success": true,
+      "size_bytes": 2104,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E08_sub_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E08_sub_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E08_sub_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E08_sub_v2.ll",
+      "success": true,
+      "size_bytes": 2104,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E09_sub_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E09_sub_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E09_sub_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E09_sub_v3.ll",
+      "success": true,
+      "size_bytes": 2133,
+      "line_count": 39,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E10_max_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E10_max_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E10_max_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E10_max_v1.ll",
+      "success": true,
+      "size_bytes": 2403,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E11_max_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E11_max_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E11_max_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E11_max_v2.ll",
+      "success": true,
+      "size_bytes": 2419,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E12_max_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E12_max_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E12_max_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E12_max_v3.ll",
+      "success": true,
+      "size_bytes": 2422,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E13_min_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E13_min_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E13_min_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E13_min_v1.ll",
+      "success": true,
+      "size_bytes": 2403,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E14_min_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E14_min_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E14_min_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E14_min_v2.ll",
+      "success": true,
+      "size_bytes": 2419,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E15_min_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E15_min_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E15_min_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E15_min_v3.ll",
+      "success": true,
+      "size_bytes": 2418,
+      "line_count": 43,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E16_absdiff_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E16_absdiff_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E16_absdiff_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E16_absdiff_v1.ll",
+      "success": true,
+      "size_bytes": 2435,
+      "line_count": 44,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E17_absdiff_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E17_absdiff_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E17_absdiff_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E17_absdiff_v2.ll",
+      "success": true,
+      "size_bytes": 2429,
+      "line_count": 44,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E18_absdiff_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E18_absdiff_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E18_absdiff_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E18_absdiff_v3.ll",
+      "success": true,
+      "size_bytes": 2421,
+      "line_count": 44,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E19_div_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E19_div_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E19_div_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E19_div_v1.ll",
+      "success": true,
+      "size_bytes": 2403,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E20_div_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E20_div_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E20_div_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E20_div_v2.ll",
+      "success": true,
+      "size_bytes": 2415,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E21_div_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E21_div_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E21_div_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E21_div_v3.ll",
+      "success": true,
+      "size_bytes": 2415,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E22_mod_v1.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E22_mod_v1.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E22_mod_v1.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E22_mod_v1.ll",
+      "success": true,
+      "size_bytes": 2431,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E23_mod_v2.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E23_mod_v2.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E23_mod_v2.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E23_mod_v2.ll",
+      "success": true,
+      "size_bytes": 2443,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "E24_mod_v3.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E24_mod_v3.ll",
+      "opt_level": "-O2",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O2 -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_c_programs/E24_mod_v3.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/experiments/extended_llvm_ir_O2/E24_mod_v3.ll",
+      "success": true,
+      "size_bytes": 2443,
+      "line_count": 47,
+      "syntax_valid": true,
+      "stderr": ""
+    }
+  ]
+}
