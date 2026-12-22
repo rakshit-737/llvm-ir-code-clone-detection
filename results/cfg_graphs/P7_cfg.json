@@ -1,0 +1,92 @@
+{
+  "program_id": "P7",
+  "file_name": "P7_maximum.ll",
+  "functions": [
+    {
+      "function_name": "find_maximum",
+      "num_basic_blocks": 4,
+      "num_cfg_edges": 4,
+      "num_conditional_branches": 1,
+      "num_unconditional_branches": 2,
+      "num_return_blocks": 1,
+      "total_predecessors": 4,
+      "total_successors": 4,
+      "cfg_density": 0.333333,
+      "max_out_degree": 2,
+      "max_in_degree": 2,
+      "cyclomatic_complexity": 2,
+      "entry_block": "entry",
+      "nodes": [
+        {
+          "id": "entry",
+          "num_instructions": 9,
+          "terminator": "br"
+        },
+        {
+          "id": "if.then",
+          "num_instructions": 3,
+          "terminator": "br"
+        },
+        {
+          "id": "if.else",
+          "num_instructions": 3,
+          "terminator": "br"
+        },
+        {
+          "id": "if.end",
+          "num_instructions": 2,
+          "terminator": "ret"
+        }
+      ],
+      "edges": [
+        {
+          "source": "entry",
+          "target": "if.then",
+          "opcode": "br"
+        },
+        {
+          "source": "entry",
+          "target": "if.else",
+          "opcode": "br"
+        },
+        {
+          "source": "if.then",
+          "target": "if.end",
+          "opcode": "br"
+        },
+        {
+          "source": "if.else",
+          "target": "if.end",
+          "opcode": "br"
+        }
+      ],
+      "program_id": "P7",
+      "is_main": 0
+    },
+    {
+      "function_name": "main",
+      "num_basic_blocks": 1,
+      "num_cfg_edges": 0,
+      "num_conditional_branches": 0,
+      "num_unconditional_branches": 0,
+      "num_return_blocks": 1,
+      "total_predecessors": 0,
+      "total_successors": 0,
+      "cfg_density": 0.0,
+      "max_out_degree": 0,
+      "max_in_degree": 0,
+      "cyclomatic_complexity": 1,
+      "entry_block": "entry",
+      "nodes": [
+        {
+          "id": "entry",
+          "num_instructions": 14,
+          "terminator": "ret"
+        }
+      ],
+      "edges": [],
+      "program_id": "P7",
+      "is_main": 1
+    }
+  ]
+}
