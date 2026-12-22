@@ -1,0 +1,9 @@
+program_id,file_name,num_functions,num_basic_blocks,num_cfg_edges,num_conditional_branches,num_unconditional_branches,num_return_blocks,total_predecessors,total_successors,avg_blocks_per_function,cfg_density,max_out_degree,max_in_degree,cyclomatic_complexity,core_fn_basic_blocks,core_fn_cfg_edges,core_fn_cyclomatic
+P1,P1_addition.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P2,P2_addition.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P3,P3_multiplication.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P4,P4_multiplication.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P5,P5_subtraction.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P6,P6_subtraction.ll,2,2,0,0,0,2,0,0,1.0,0.0,0,0,2,1,0,1
+P7,P7_maximum.ll,2,5,4,1,2,2,4,4,2.5,0.333333,2,2,3,4,4,2
+P8,P8_maximum.ll,2,4,3,1,1,2,3,3,2.0,0.5,2,2,3,3,3,2
