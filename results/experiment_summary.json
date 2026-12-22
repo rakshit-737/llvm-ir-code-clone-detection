@@ -1,0 +1,57 @@
+{
+  "generated_utc": "2026-12-22T12:50:14.481268+00:00",
+  "random_seed": 42,
+  "environment": {
+    "clang_path": "/usr/bin/clang",
+    "clang_version": "clang version 22.1.8 (Fedora 22.1.8-4.fc44)",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "networkx": "3.7",
+      "joblib": "1.6.0",
+      "llvmlite": "0.50.0"
+    }
+  },
+  "counts": {
+    "c_programs": 8,
+    "instruction_feature_cols": 44,
+    "cfg_feature_cols": 18,
+    "labelled_pairs": 8,
+    "positive_pairs": 4,
+    "negative_pairs": 4
+  },
+  "best_loocv_accuracy": 1.0,
+  "best_loocv_models": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "SVM (RBF)",
+    "SVM (Linear)",
+    "KNN (k=3)",
+    "Gradient Boosting"
+  ],
+  "best_disjoint_accuracy": 0.8333,
+  "best_disjoint_models": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "SVM (Linear)",
+    "KNN (k=3)",
+    "Gradient Boosting"
+  ],
+  "extended_benchmark_executed": false,
+  "step_timings_seconds": {
+    "check_deps": 0.026,
+    "generate_ir": 1.082,
+    "instruction_features": 0.099,
+    "cfg_features": 0.045,
+    "combine_features": 0.072,
+    "create_pairs": 0.052,
+    "train_model": 13.438,
+    "visualize_results": 9.13
+  }
+}
