@@ -1,0 +1,177 @@
+{
+  "project_name": "LLVM IR-Based Code Clone Detection Using Machine Learning and Structural Feature Analysis",
+  "course_code": "BCSE307L",
+  "course_name": "Compiler Design Theory",
+  "slot": "43+L44",
+  "random_seed": 42,
+  "compiler": {
+    "executable": "clang",
+    "c_standard": "c11",
+    "primary_opt_level": "-O0",
+    "primary_extra_flags": [
+      "-Xclang",
+      "-disable-O0-optnone",
+      "-fno-discard-value-names"
+    ],
+    "secondary_opt_levels": [
+      "-O2"
+    ],
+    "syntax_verify": true,
+    "timeout_seconds": 30
+  },
+  "paths": {
+    "c_programs_dir": "c_programs",
+    "llvm_ir_dir": "llvm_ir",
+    "optimized_ir_dir": "llvm_ir/optimized_O2",
+    "instruction_features_csv": "instruction_features.csv",
+    "cfg_features_csv": "cfg_features.csv",
+    "hybrid_features_csv": "hybrid_features.csv",
+    "clone_pairs_csv": "clone_pairs.csv",
+    "model_comparison_csv": "model_comparison.csv",
+    "model_performance_png": "model_performance.png",
+    "models_dir": "models",
+    "results_dir": "results",
+    "figures_dir": "results/figures",
+    "logs_dir": "logs",
+    "experiments_dir": "experiments"
+  },
+  "features": {
+    "core_instructions": [
+      "add",
+      "sub",
+      "mul",
+      "load",
+      "store",
+      "alloca",
+      "icmp",
+      "br",
+      "ret",
+      "call"
+    ],
+    "extended_instructions": [
+      "sdiv",
+      "udiv",
+      "srem",
+      "urem",
+      "phi",
+      "select",
+      "getelementptr",
+      "and",
+      "or",
+      "xor",
+      "shl",
+      "lshr",
+      "ashr",
+      "switch",
+      "sext",
+      "zext",
+      "trunc"
+    ],
+    "semantic_instructions": [
+      "add",
+      "sub",
+      "mul",
+      "sdiv",
+      "udiv",
+      "srem",
+      "urem",
+      "icmp",
+      "br",
+      "select",
+      "phi",
+      "switch"
+    ],
+    "cfg_metrics": [
+      "num_functions",
+      "num_basic_blocks",
+      "num_cfg_edges",
+      "num_conditional_branches",
+      "num_unconditional_branches",
+      "num_return_blocks",
+      "total_predecessors",
+      "total_successors",
+      "avg_blocks_per_function",
+      "cfg_density",
+      "max_out_degree",
+      "max_in_degree",
+      "cyclomatic_complexity"
+    ]
+  },
+  "ml": {
+    "knn_neighbors": 3,
+    "rf_estimators": 100,
+    "rf_max_depth": 4,
+    "gb_estimators": 50,
+    "gb_learning_rate": 0.1,
+    "gb_max_depth": 2,
+    "dt_max_depth": 4,
+    "svm_c": 1.0,
+    "lr_c": 1.0
+  },
+  "assignment_pairs": [
+    {
+      "pair_id": "Pair_1",
+      "program_a": "P1",
+      "program_b": "P2",
+      "label": 1,
+      "clone_type": "Type-1",
+      "reason": "Addition"
+    },
+    {
+      "pair_id": "Pair_2",
+      "program_a": "P3",
+      "program_b": "P4",
+      "label": 1,
+      "clone_type": "Type-2",
+      "reason": "Multiplication"
+    },
+    {
+      "pair_id": "Pair_3",
+      "program_a": "P5",
+      "program_b": "P6",
+      "label": 1,
+      "clone_type": "Type-2",
+      "reason": "Subtraction"
+    },
+    {
+      "pair_id": "Pair_4",
+      "program_a": "P7",
+      "program_b": "P8",
+      "label": 1,
+      "clone_type": "Type-3",
+      "reason": "Maximum functionality"
+    },
+    {
+      "pair_id": "Pair_5",
+      "program_a": "P1",
+      "program_b": "P3",
+      "label": 0,
+      "clone_type": "Non-clone",
+      "reason": "Different operations"
+    },
+    {
+      "pair_id": "Pair_6",
+      "program_a": "P1",
+      "program_b": "P5",
+      "label": 0,
+      "clone_type": "Non-clone",
+      "reason": "Different operations"
+    },
+    {
+      "pair_id": "Pair_7",
+      "program_a": "P3",
+      "program_b": "P7",
+      "label": 0,
+      "clone_type": "Non-clone",
+      "reason": "Different functionality"
+    },
+    {
+      "pair_id": "Pair_8",
+      "program_a": "P5",
+      "program_b": "P8",
+      "label": 0,
+      "clone_type": "Non-clone",
+      "reason": "Different functionality"
+    }
+  ]
+}
