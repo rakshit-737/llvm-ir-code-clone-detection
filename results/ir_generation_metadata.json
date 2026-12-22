@@ -1,0 +1,109 @@
+{
+  "timestamp_utc": "2026-12-22T12:49:51.078341+00:00",
+  "platform": "Linux-7.3.6-200.fc44.x86_64-x86_64-with-glibc2.43",
+  "python_version": "3.12.14",
+  "clang_path": "/usr/bin/clang",
+  "clang_version": "clang version 22.1.8 (Fedora 22.1.8-4.fc44)",
+  "c_standard": "c11",
+  "opt_level": "-O0",
+  "extra_flags": [
+    "-Xclang",
+    "-disable-O0-optnone",
+    "-fno-discard-value-names"
+  ],
+  "c_dir": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs",
+  "ir_dir": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir",
+  "total_files": 8,
+  "succeeded": 8,
+  "failed": 0,
+  "files": [
+    {
+      "c_file": "P1_addition.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P1_addition.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P1_addition.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P1_addition.ll",
+      "success": true,
+      "size_bytes": 2369,
+      "line_count": 54,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P2_addition.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P2_addition.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P2_addition.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P2_addition.ll",
+      "success": true,
+      "size_bytes": 2369,
+      "line_count": 54,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P3_multiplication.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P3_multiplication.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P3_multiplication.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P3_multiplication.ll",
+      "success": true,
+      "size_bytes": 2351,
+      "line_count": 54,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P4_multiplication.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P4_multiplication.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P4_multiplication.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P4_multiplication.ll",
+      "success": true,
+      "size_bytes": 2331,
+      "line_count": 54,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P5_subtraction.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P5_subtraction.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P5_subtraction.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P5_subtraction.ll",
+      "success": true,
+      "size_bytes": 2385,
+      "line_count": 54,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P6_subtraction.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P6_subtraction.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P6_subtraction.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P6_subtraction.ll",
+      "success": true,
+      "size_bytes": 2524,
+      "line_count": 56,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P7_maximum.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P7_maximum.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P7_maximum.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P7_maximum.ll",
+      "success": true,
+      "size_bytes": 2780,
+      "line_count": 66,
+      "syntax_valid": true,
+      "stderr": ""
+    },
+    {
+      "c_file": "P8_maximum.c",
+      "ll_file": "/run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P8_maximum.ll",
+      "opt_level": "-O0",
+      "command": "/usr/bin/clang -std=c11 -S -emit-llvm -O0 -Xclang -disable-O0-optnone -fno-discard-value-names /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/c_programs/P8_maximum.c -o /run/media/rakshit-737/New Volume/YEAR 3/SEM 5/CD/clone_project/llvm_ir/P8_maximum.ll",
+      "success": true,
+      "size_bytes": 2614,
+      "line_count": 63,
+      "syntax_valid": true,
+      "stderr": ""
+    }
+  ]
+}
