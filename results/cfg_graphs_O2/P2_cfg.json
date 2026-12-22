@@ -1,0 +1,56 @@
+{
+  "program_id": "P2",
+  "file_name": "P2_addition.ll",
+  "functions": [
+    {
+      "function_name": "add_numbers",
+      "num_basic_blocks": 1,
+      "num_cfg_edges": 0,
+      "num_conditional_branches": 0,
+      "num_unconditional_branches": 0,
+      "num_return_blocks": 1,
+      "total_predecessors": 0,
+      "total_successors": 0,
+      "cfg_density": 0.0,
+      "max_out_degree": 0,
+      "max_in_degree": 0,
+      "cyclomatic_complexity": 1,
+      "entry_block": "entry",
+      "nodes": [
+        {
+          "id": "entry",
+          "num_instructions": 2,
+          "terminator": "ret"
+        }
+      ],
+      "edges": [],
+      "program_id": "P2",
+      "is_main": 0
+    },
+    {
+      "function_name": "main",
+      "num_basic_blocks": 1,
+      "num_cfg_edges": 0,
+      "num_conditional_branches": 0,
+      "num_unconditional_branches": 0,
+      "num_return_blocks": 1,
+      "total_predecessors": 0,
+      "total_successors": 0,
+      "cfg_density": 0.0,
+      "max_out_degree": 0,
+      "max_in_degree": 0,
+      "cyclomatic_complexity": 1,
+      "entry_block": "entry",
+      "nodes": [
+        {
+          "id": "entry",
+          "num_instructions": 2,
+          "terminator": "ret"
+        }
+      ],
+      "edges": [],
+      "program_id": "P2",
+      "is_main": 1
+    }
+  ]
+}
