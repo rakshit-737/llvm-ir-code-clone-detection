@@ -1,0 +1,22 @@
+feature_view,num_features,model,evaluation,n_eval,tp,tn,fp,fn,accuracy,acc_ci95_low,acc_ci95_high,precision,recall,f1_score,specificity,roc_auc,fpr,fnr
+instruction_only,8,Logistic Regression,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,Decision Tree,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,Random Forest,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,SVM (RBF),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,SVM (Linear),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,KNN (k=3),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+instruction_only,8,Gradient Boosting,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+cfg_only,8,Logistic Regression,LOOCV (N=8),8,3,2,2,1,0.625,0.3057,0.8632,0.6,0.75,0.6667,0.5,0.5,0.5,0.25
+cfg_only,8,Decision Tree,LOOCV (N=8),8,0,2,2,4,0.25,0.0715,0.5907,0.0,0.0,0.0,0.5,0.4375,0.5,1.0
+cfg_only,8,Random Forest,LOOCV (N=8),8,3,2,2,1,0.625,0.3057,0.8632,0.6,0.75,0.6667,0.5,0.375,0.5,0.25
+cfg_only,8,SVM (RBF),LOOCV (N=8),8,4,1,3,0,0.625,0.3057,0.8632,0.5714,1.0,0.7273,0.25,0.0,0.75,0.0
+cfg_only,8,SVM (Linear),LOOCV (N=8),8,4,2,2,0,0.75,0.4093,0.9285,0.6667,1.0,0.8,0.5,0.0,0.5,0.0
+cfg_only,8,KNN (k=3),LOOCV (N=8),8,4,2,2,0,0.75,0.4093,0.9285,0.6667,1.0,0.8,0.5,0.5625,0.5,0.0
+cfg_only,8,Gradient Boosting,LOOCV (N=8),8,0,2,2,4,0.25,0.0715,0.5907,0.0,0.0,0.0,0.5,0.4375,0.5,1.0
+hybrid,10,Logistic Regression,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,Decision Tree,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,Random Forest,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,SVM (RBF),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,SVM (Linear),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,KNN (k=3),LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
+hybrid,10,Gradient Boosting,LOOCV (N=8),8,4,4,0,0,1.0,0.6756,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0
