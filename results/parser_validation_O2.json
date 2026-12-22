@@ -1,0 +1,102 @@
+{
+  "all_parsers_agreed": true,
+  "num_files": 8,
+  "files": [
+    {
+      "file": "P1_addition.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P1"
+    },
+    {
+      "file": "P2_addition.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P2"
+    },
+    {
+      "file": "P3_multiplication.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P3"
+    },
+    {
+      "file": "P4_multiplication.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P4"
+    },
+    {
+      "file": "P5_subtraction.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P5"
+    },
+    {
+      "file": "P6_subtraction.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P6"
+    },
+    {
+      "file": "P7_maximum.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P7"
+    },
+    {
+      "file": "P8_maximum.ll",
+      "llvmlite_available": true,
+      "llvmlite_backend": "llvmlite-22.1.0",
+      "exact_match": true,
+      "llvmlite_total": 4,
+      "textual_total": 4,
+      "llvmlite_blocks": 2,
+      "textual_blocks": 2,
+      "differences": {},
+      "program_id": "P8"
+    }
+  ]
+}
