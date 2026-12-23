@@ -11,7 +11,7 @@
 
 **Rakshit Rameshbabu (`24BYB1117`)** · Vellore Institute of Technology (VIT) Chennai  
 **Course:** BCSE307L – Compiler Design Theory (Digital Assignment 1)  
-**Full Report:** [`24BYB1117_Rakshit_DA1_LLVM_Code_Clone_Detection_Project_Report.pdf`](./24BYB1117_Rakshit_DA1_LLVM_Code_Clone_Detection_Project_Report.pdf)
+**Interactive Research Site:** [`rakshit-737.github.io/llvm-ir-code-clone-detection`](https://rakshit-737.github.io/llvm-ir-code-clone-detection/) · **Full Report:** [`24BYB1117_Rakshit_DA1_LLVM_Code_Clone_Detection_Project_Report.pdf`](./24BYB1117_Rakshit_DA1_LLVM_Code_Clone_Detection_Project_Report.pdf)
 
 </div>
 
