@@ -1,0 +1,39 @@
+:root {
+  /* Core Editorial Research Palette */
+  --bg: #090A0C;
+  --bg-2: #101216;
+  --surface: #171A20;
+  --surface-2: #1D2129;
+
+  --text: #F1EFE9;
+  --text-2: #A2A5AB;
+  --muted: #696E77;
+
+  --accent: #D6A96C;
+  --accent-dim: rgba(214, 169, 108, 0.14);
+  --accent-line: rgba(214, 169, 108, 0.42);
+  --tech: #8EA6B8;
+  --tech-dim: rgba(142, 166, 184, 0.12);
+  --tech-line: rgba(142, 166, 184, 0.35);
+  --neg: #C97A7E;
+  --neg-dim: rgba(201, 122, 126, 0.12);
+  --ok: #88B39C;
+
+  --border: rgba(255, 255, 255, 0.10);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Rhythm */
+  --container-max: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --nav-h: 64px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

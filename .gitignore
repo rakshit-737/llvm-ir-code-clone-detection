@@ -25,3 +25,7 @@ Thumbs.db
 
 # Logs (regenerated on every run)
 logs/*.log
+
+# Website build artifacts & dependencies
+website/node_modules/
+website/dist/
